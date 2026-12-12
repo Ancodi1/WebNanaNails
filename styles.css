@@ -28,6 +28,8 @@
 .gallery .work-card img{object-fit:contain}
 
 /* Galería vertical adaptada a cada fotografía */
-.gallery .work-grid{display:flex;flex-direction:column;align-items:center;gap:24px}
-.gallery .work-card{width:min(100%,650px);height:auto;margin:0}
+.gallery .work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px;max-width:1000px;margin:0 auto}
+.gallery .work-card{width:100%;height:auto;margin:0}
 .gallery .work-card img{height:auto;object-fit:initial}
+
+@media(max-width:800px){.gallery .work-grid{gap:12px}.gallery .work-label{padding:12px}.gallery .work-label p{font-size:clamp(16px,4vw,24px)}}
