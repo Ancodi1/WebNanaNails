@@ -26,3 +26,8 @@
 
 /* Mostrar las fotografías completas en la galería */
 .gallery .work-card img{object-fit:contain}
+
+/* Galería vertical adaptada a cada fotografía */
+.gallery .work-grid{display:flex;flex-direction:column;align-items:center;gap:24px}
+.gallery .work-card{width:min(100%,650px);height:auto;margin:0}
+.gallery .work-card img{height:auto;object-fit:initial}
